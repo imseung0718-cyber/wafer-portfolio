@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --background: #030408;
+  --background-elev: #090c16;
+  --foreground: #e6ecf5;
+  --foreground-dim: #8b96ab;
+  --accent-cyan: #5fd9ff;
+  --accent-violet: #a78bfa;
+  --accent-amber: #ffcf6b;
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-elev: var(--background-elev);
+  --color-foreground: var(--foreground);
+  --color-foreground-dim: var(--foreground-dim);
+  --color-accent-cyan: var(--accent-cyan);
+  --color-accent-violet: var(--accent-violet);
+  --color-accent-amber: var(--accent-amber);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: center top;
+}
+
+::selection {
+  background: var(--accent-cyan);
+  color: #05070d;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1c2436;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2a3550;
+}
+
+.text-glow-cyan {
+  text-shadow: 0 0 24px rgba(95, 217, 255, 0.35);
+}
+
+.card {
+  background: var(--background-elev);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+}
